@@ -9,7 +9,7 @@
   <a href="https://phoneware.us/customers">Customer stories</a>
 </p>
 
-## The phone company you don't have to think about
+## A phone company that picks up
 
 Phoneware gives businesses across the United States their cloud phone system, texting, contact center, and the internet underneath. We've designed, installed, and supported phone systems since 1982. Call us and you reach a technician who knows your account by name, and support is included for the life of your service at no extra charge.
 
