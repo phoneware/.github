@@ -44,7 +44,7 @@ Phoneware gives businesses across the United States their cloud phone system, te
 
 ### And the rest of your day, from the same place
 
-| | |
+| Product | What you get |
 |---|---|
 | [**Business texting**](https://phoneware.us/business-texting) | Phoneware Texting powered by Clerk. Customers text the number they already call. |
 | [**Mobility**](https://phoneware.us/mobility) | Your extension on your cell, laptop, the web, or Microsoft Teams. |
